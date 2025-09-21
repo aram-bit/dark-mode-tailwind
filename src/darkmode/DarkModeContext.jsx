@@ -1,8 +1,10 @@
 import { createContext, useContext, useEffect, useState } from "react";
+import useLocalStorageState from "./useLocalStorageState";
 
 const DarkModeContext = createContext();
 export default function DarkModeProvider({ children }) {
-  const [isDarkMode, setIsDarkMode] = useState(false);
+  const [isDarkMode, setIsDarkMode] = useLocalStorageState("isDarkMode", false);
+
   const toggleDarkMode = () => setIsDarkMode((prev) => !prev);
   useEffect(() => {
     if (isDarkMode) {
