@@ -1,5 +1,6 @@
 import { HiLogout, HiOutlineUser, HiSun } from "react-icons/hi";
 import { Link } from "react-router-dom";
+import DarkModeToggle from "../darkmode/DarkModeToggle";
 
 function Header() {
   return (
@@ -15,7 +16,7 @@ function Header() {
             </Link>
           </li>
           <li className="flex">
-            <HiSun />
+            <DarkModeToggle />{" "}
           </li>
           <li className="flex">
             <HiLogout />
